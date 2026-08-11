@@ -1,0 +1,191 @@
+RESULTADO P/ TOKENS:
+Acurácia: 18.7023%
+Precisão média: 0.0119
+Cobertura média: 0.0117
+Medida-F média: 0.0104
+
+TOP 100 TOKENS (na medida-F)
+Token             Precisão  Cobertura   Medida-F
+--------------------------------------------------
+capita               1.000      1.000      1.000
+ronaldo              1.000      1.000      1.000
+wars                 1.000      1.000      1.000
+schulzinger          1.000      1.000      1.000
+privilegiado         1.000      1.000      1.000
+elétricos            1.000      1.000      1.000
+sorkin               1.000      1.000      1.000
+jato                 1.000      1.000      1.000
+keys                 1.000      1.000      1.000
+louis                1.000      1.000      1.000
+júnior               1.000      1.000      1.000
+car                  1.000      1.000      1.000
+bull                 1.000      1.000      1.000
+dern                 1.000      1.000      1.000
+lies                 1.000      1.000      1.000
+king                 1.000      1.000      1.000
+maduro               1.000      1.000      1.000
+mineiro              1.000      1.000      1.000
+padilha              1.000      1.000      1.000
+carbônico            1.000      1.000      1.000
+cadorin              1.000      1.000      1.000
+night                1.000      1.000      1.000
+bomfim               1.000      1.000      1.000
+vettel               1.000      1.000      1.000
+tropical             1.000      1.000      1.000
+despertam            1.000      1.000      1.000
+aires                1.000      1.000      1.000
+things               1.000      1.000      1.000
+hooker               1.000      1.000      1.000
+grosso               1.000      1.000      1.000
+gaga                 1.000      1.000      1.000
+<e>                  0.994      1.000      0.997
+centrais             0.667      1.000      0.800
+rita                 0.667      1.000      0.800
+unidos               0.625      1.000      0.769
+mendes               0.750      0.750      0.750
+guevara              0.600      1.000      0.750
+latina               0.571      1.000      0.727
+alegre               0.571      1.000      0.727
+médio                1.000      0.500      0.667
+angeles              0.500      1.000      0.667
+times                1.000      0.500      0.667
+gabriel              1.000      0.500      0.667
+horizonte            0.500      1.000      0.667
+jong-un              0.500      1.000      0.667
+fernandes            1.000      0.500      0.667
+preto                1.000      0.500      0.667
+hamilton             1.000      0.500      0.667
+lima                 1.000      0.500      0.667
+vieira               0.500      1.000      0.667
+morales              1.000      0.500      0.667
+baldwin              1.000      0.500      0.667
+little               0.500      1.000      0.667
+caramelizada         0.500      1.000      0.667
+ricciardo            0.500      1.000      0.667
+bloom                1.000      0.500      0.667
+mirror               0.500      1.000      0.667
+robbie               1.000      0.500      0.667
+lúcia                1.000      0.500      0.667
+precaução            1.000      0.500      0.667
+teórica              0.500      1.000      0.667
+árabe                1.000      0.500      0.667
+in                   0.667      0.500      0.571
+sociais              0.800      0.444      0.571
+décadas              0.444      0.667      0.533
+dodge                0.667      0.444      0.533
+santos               0.500      0.500      0.500
+bruto                0.500      0.500      0.500
+parque               0.500      0.500      0.500
+the                  1.000      0.333      0.500
+individuais          1.000      0.333      0.500
+concorrência         0.500      0.500      0.500
+haviam               0.500      0.500      0.500
+financeiras          0.333      1.000      0.500
+vaga                 1.000      0.333      0.500
+correto              0.500      0.500      0.500
+paula                1.000      0.333      0.500
+expresso             0.333      1.000      0.500
+central              0.364      0.667      0.471
+trump                1.000      0.308      0.471
+social               0.500      0.444      0.471
+catarina             0.286      1.000      0.444
+humanos              0.286      1.000      0.444
+americana            1.000      0.286      0.444
+york                 0.267      1.000      0.421
+paulo                0.272      0.926      0.420
+batista              0.455      0.385      0.417
+milhão               1.000      0.250      0.400
+policial             1.000      0.250      0.400
+espanha              1.000      0.250      0.400
+tendências           1.000      0.250      0.400
+positivo             0.500      0.333      0.400
+de                   0.293      0.491      0.367
+fixa                 0.222      1.000      0.364
+ser                  0.267      0.538      0.357
+janot                0.429      0.300      0.353
+premiada             0.200      1.000      0.333
+europeia             0.200      1.000      0.333
+fogo                 1.000      0.200      0.333
+doria                0.667      0.222      0.333
+
+
+RESULTADO P/ TAGS:
+Acurácia: 89.1416%
+Precisão média: 0.8422
+Cobertura média: 0.8048
+Medida-F média: 0.8197
+
+RANKING DE TAGS (na medida-F)
+Token             Precisão  Cobertura   Medida-F
+--------------------------------------------------
+PUNCT                1.000      1.000      1.000
+SYM                  1.000      0.992      0.996
+ADP                  0.986      0.984      0.985
+CCONJ                0.990      0.973      0.982
+DET                  0.964      0.981      0.972
+AUX                  0.947      0.977      0.962
+ADV                  0.942      0.927      0.934
+NOUN                 0.915      0.952      0.933
+NUM                  0.947      0.905      0.926
+VERB                 0.929      0.914      0.921
+PRON                 0.878      0.864      0.871
+ADJ                  0.787      0.847      0.816
+PROPN                0.857      0.738      0.793
+SCONJ                0.777      0.732      0.754
+INTJ                 1.000      0.600      0.750
+X                    0.400      0.295      0.340
+PART                 0.000      0.000      0.000
+
+50 TOKENS MAIS ERRADOS NA ETIQUETAGEM (em termos absolutos)
+Token              Acertos      Erros
+--------------------------------------------------
+que                    572        125
+o                     1623         90
+a                     1842         80
+como                    76         51
+se                     166         48
+até                     36         32
+um                     272         27
+uma                    239         17
+as                     313         14
+tem                     52         13
+já                      54         11
+quando                  29         10
+havia                    8          9
+quanto                   1          8
+mais                   159          7
+os                     407          7
+todos                   11          7
+nem                     12          7
+foi                    118          6
+banco                    6          6
+polícia                 16          6
+civil                    3          6
+poder                    7          6
+central                  1          6
+rei                      1          6
+muito                   31          5
+partido                  8          5
+mesmo                   32          5
+educação                 3          5
+m                        0          5
+tanto                    3          5
+são                     89          4
+ter                     37          4
+via                      1          4
+conta                   16          4
+vai                     22          4
+preciso                  8          4
+nossa                    9          4
+distrito                 1          4
+certo                    4          4
+cdu                      0          4
+lei                      9          4
+seja                     7          4
+social                   6          4
+essa                    40          4
+seguro                   4          4
+relógio                  0          4
+inglês                   0          4
+comum                    1          4
+nacional                 8          4
